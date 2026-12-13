@@ -1,8 +1,8 @@
 {
   "meta": {
     "status": "ready",
-    "generated_at": "2026-12-12T12:18:01.019813+00:00",
-    "generated_et": "2026-12-12T07:18:01.019813-05:00",
+    "generated_at": "2026-12-13T09:58:46.094266+00:00",
+    "generated_et": "2026-12-13T04:58:46.094266-05:00",
     "market_data_dates": [
       "2026-12-11"
     ],
@@ -49,7 +49,7 @@
         "name": "利率与能源",
         "score": 15,
         "max": 20,
-        "reason": "10Y 4.88% · Brent近5个观测值变化 -7.5%",
+        "reason": "10Y 4.88% · Brent近5个观测值变化 -9.4%",
         "coverage": "Yahoo Finance · ^TNX（FRED 不可用时的兜底） + Yahoo Finance · BZ=F（FRED 不可用时的兜底）"
       }
     ],
@@ -2345,19 +2345,59 @@
       "key": "brent",
       "name": "Brent 原油期货（BZ=F 近月）",
       "unit": "USD/桶",
-      "value": 84.77,
+      "value": 83.04,
       "date": "2026-12-11",
-      "change_5obs": -6.86,
-      "change_5obs_pct": -7.49,
+      "change_5obs": -8.59,
+      "change_5obs_pct": -9.37,
       "source": "Yahoo Finance · BZ=F（FRED 不可用时的兜底）",
       "url": "https://finance.yahoo.com/quote/BZ%3DF"
     }
   ],
   "news": [
     {
+      "title": "SK Hynix Wins Second Straight GSA Award, Recognized for HBM4 and 100 Trillion Won Quarterly Revenue - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sbkticmxmOEI5RFEzaDUyQVFwWlVKTzBIMnotWUsyUUU5OVF3ZlBQUXBrZFVJWDFYbUNFSHYxbHRwSmFqckpNOEdnM3B4ck9QVkQzUUlWTHJmc2xKUHhFSk1HYi1NMVU2VFNrWmFWVm9nOWl4dWc?oc=5",
+      "published_at": "2026-12-13T09:05:00+00:00",
+      "publisher": "BigGo Finance",
+      "category": "半导体",
+      "potentially_material": true,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "[Dongyeouido Weekly] Oracle and Micron Earnings to Test AI Investment Funding - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NQjZid2pEZjlBelRLNndfeTU4dmtxMmhjZFpmNFZJR3RMSVlwNEJYRnNiNVVfMnkyQmpOQlpDM1NNam1DY0xfLXZFbw?oc=5",
+      "published_at": "2026-12-13T07:03:52+00:00",
+      "publisher": "매일경제",
+      "category": "半导体",
+      "potentially_material": true,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+      "published_at": "2026-12-13T00:02:01+00:00",
+      "publisher": "WSJ",
+      "category": "宏观",
+      "potentially_material": true,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Byd Company Adr Stock Price Forecast. Should You Buy BYDDY? - StockInvest.us",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wX1ZZNnJ3RWI5cDVTOXotYV9TMTQ5SVdMajdrUkEzN19Wd2UwYk5zMlhDc1ZPd3kzeFhHYWVRSUpuOEgxNHdSMXRR?oc=5",
+      "published_at": "2026-12-11T23:20:42+00:00",
+      "publisher": "StockInvest.us",
+      "category": "中概",
+      "potentially_material": true,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
       "title": "symbol__ Stock Quote Price and Forecast - CNN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YX3luXzNQYkVaQnFfYTQ3OEI1NENsSGlHT1lnOVdtY1JXMFhDMG8xTE1ETXFIQld4d2hvY0ZMUTV6elJaMF8yc21UZ19WOG5X?oc=5",
-      "published_at": "2026-12-11T07:03:51+00:00",
+      "published_at": "2026-12-11T17:51:30+00:00",
       "publisher": "CNN",
       "category": "半导体",
       "potentially_material": true,
@@ -2375,19 +2415,19 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFpkTFhaQzBTMUFramNVcDdDV2d3c2h3VkZOTXQtaHQ1NTZmVXdPLXh4dVpQMjF5UVZTZWFWQ010dUhjNlFwOWJoVHB6ZnlidjhYb1NYdXFZNXJJR2tPUnhlS1p1N1c4Z3ZHRkpXbGw2MG0yeS16NkhSNHExckVmc2NHNUFhTlZKZkNHeVk0RDNPcDNBLTY5SmhuRVJ0M3EyZksxZ0FYYnVLZUR0XzlnMDdQXzE1MHRRc1F5d3g3Y1hSaGM?oc=5",
-      "published_at": "2026-12-10T04:46:04+00:00",
-      "publisher": "Investing.com",
-      "category": "半导体",
+      "title": "Bulgaria Cites Nuclear Power Plant Concerns Over New EU Sanctions on Russia - US Muslims",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3g4V0VWQXVLaXE4SWJzTUZ4RXVUQy0yeDIyQ0FnVFFfLUh5djBSU1ItbVpKWGhPS1FkS2sxNFhFa21TYXB4MkNCblU0MUZZSzUzT2pCRmphZTF2eDNhdlZhUGEyZ3lSbDR2RHlLajFld29sSkY3YUlLU09GZHgyejZOM0RLT2lTZERDQ2pEdDhtY3k0OHZHT2RiUXRNYWwtRXc0enY3SUo3RFR5R2lCTTdYa9IBwwFBVV95cUxOeFZ0Vi1ZM21wZ3lrbklqRjRKQWs4NUFNTkZhYlJhcU5FUHpnT2VCNkx1bGQ3SFJtaVFSbWh0MnhQdk5FLUo1V05kRjlhdk9rbmFyUE1PY3libDVfbnhRTUhiOE5ZTElhemoxQVpiS2UzOVhWQmI1aEc3cWtWWWpkc1ZvN05tTERQQndGSG1GaFFHN3RGOEs3T3hFRktrNmxjcVpYd25pTEhNdmliblYtNnBpSDRGaEtiaENrajNUUWtMamc?oc=5",
+      "published_at": "2026-12-10T16:26:00+00:00",
+      "publisher": "US Muslims",
+      "category": "监管",
       "potentially_material": true,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTTIxY0pqWHplWnAwcEQ5aG5wOVFRR3RZZzU0WUsyWEpseWw3bUtCT1FxbXdZX01lTElZNVpfdGpWZU1MMGJVRGhmQzVnaS1rOFpfcHJubjZ0VzhJZUhSYUhxckpwbFdIMjlQQXRsNmRzRlVpQTRBYUQ4c21xMl83T0tSU1VxQlhDY1djcFk2cDhjSmRFLXk0RWtWUnpaem1k?oc=5",
-      "published_at": "2026-12-12T11:56:02+00:00",
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
+      "published_at": "2026-12-13T07:47:00+00:00",
       "publisher": "Yahoo Finance",
       "category": "科技",
       "potentially_material": false,
@@ -2395,9 +2435,9 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmVGS1F0RjVGVDdOVHZFNUUwSFBkbVZ3dHFGVjRIMUh1eXU0SmlIZGp3UXFiMmtRdUtDQkZheE15VE85eVVDNEJsU1g2NFZ3dkVaZFdGSHFYWUNWcGZEOS1VMUgzMFZ3LVdEY1ktSEZKWGt1ZTFLdzNySl9HbkRGOVRYZkdrYWdpQ01xV1ZjNGVhaG9jSUFQNmliNk5mUQ?oc=5",
-      "published_at": "2026-12-12T09:15:02+00:00",
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
+      "published_at": "2026-12-13T07:27:01+00:00",
       "publisher": "The Motley Fool",
       "category": "科技",
       "potentially_material": false,
@@ -2405,21 +2445,91 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Nvidia and Tesla stocks fall as Wall Street faces turbulence - Ticker News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0RxNFlTaFFNTUkxQ0dZZHA3R3BBT3B2V1o0Z3c4UmZXTmxpZGZGVzNweEpsOUhjcjhMeFpzVUNwR1VPRDRxb25CSngwcm96SEJPT2JraVZjQ0tHMzM2YnJTeGV6aGpUUXBmc2NaTTJNMU5adENRWTNnV05BRDhEeEFJQktKeEV2WlJJ?oc=5",
-      "published_at": "2026-12-12T08:30:34+00:00",
-      "publisher": "Ticker News",
+      "title": "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+      "published_at": "2026-12-13T03:42:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "category": "半导体",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Rates Markets Always Provide the Guiding Light: Common Inflation Factor, Distinct Growth News - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVlRQcXowZC1saVNMZVdvM3Y5bzJNOFd2MjJma2k4bm5xRU1YS0QwLWdBME9tWkJVeERxM1UtUndoUXQ5V3Nyai1SZEc1RVNobmZlUG9VRzNlX2lsbUFKb3lXQTRtTTI4cXRBbWwzbVFlQnpOQXQtSk03bmlJMU1odFB3?oc=5",
+      "published_at": "2026-12-13T02:00:34+00:00",
+      "publisher": "The Dark Side Of The Boom",
+      "category": "宏观",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Samsung Electronics' HBM Share Hits 35%, Narrowing Gap With SK Hynix to 9 Percentage Points - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMHdEV2NrNFNNRVFyMHpUOWlQNktqcDJCZm9ZV0xDVV9SVGRWOHpLVm5FM09iYTdVN1AxelRxcE84SS14dnJoa1ZEU3BkSC03N2EzV0swX3NGSkdhbFlsdFp2T3RRVHZfUEVLRENEZWZOenJNMkE?oc=5",
+      "published_at": "2026-12-13T01:55:00+00:00",
+      "publisher": "BigGo Finance",
+      "category": "半导体",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
+      "published_at": "2026-12-12T23:53:13+00:00",
+      "publisher": "WSJ",
       "category": "科技",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - The Morning Call",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwandRTVBDSDdLSnk2QTlHcVphaWdpWUtuVTNJbVZQMUpyOG5HMWNkWEJfN2o3dmY0ejhWUHRhX2ZoQW1HWDJ0UlVpRGMtMk8zaFpPZnhoN1ZMLUNKdHJoX2hGNFVoUzFPTzJhbURmdw?oc=5",
-      "published_at": "2026-12-12T08:16:04+00:00",
-      "publisher": "The Morning Call",
-      "category": "宏观",
+      "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year - SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pOVp4ZnRJS1lXaVRoWThfMHEtLTRIdGtGOUlGdmFVc1V6cWt0aF9YT182cGZuU1BMY2ZyanlZM3B4VlNNT3hKRTl4T2Vwak1QaFJVaVJSVkxNWEh5Q1REWg?oc=5",
+      "published_at": "2026-12-12T23:49:22+00:00",
+      "publisher": "SK hynix",
+      "category": "半导体",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVNSYXY0cFBSYlJKNGhKTEdxYVBSWkVVaGQ1TFVmQzBnUVpxQmtaWHI1Q2VGajdEZGNyMXc1RVVOall0OXhUQkJvS2pqd2I4cDJRcXUxVHZZcjFxVXlnVkNnaDI3UlU0Tm1ZSU8tTE56LV9zTExBNThzVEVwbDVMTVBMaWhOcV80VWU0dFpMV05qZTktTUZMN280eU44VlJHclhr?oc=5",
+      "published_at": "2026-12-12T19:25:00+00:00",
+      "publisher": "Nasdaq",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFVad3d0Y0JtazhROUZfZFlYWDMtdU13SnQ5ajAtQldJRkJGNmJJd2loenktaW9RcW9ZVm9jbGhPWE5SRTc3UmV5RndxRWdxR19jVGdsZ29zdTBhTHFsbGNNUHFpdDhCUW41ajRXSGZoc01pNEV2QnJydEEyVUFWRk85dGZYSjFzOW9ZQm11enhjUQ?oc=5",
+      "published_at": "2026-12-12T18:59:02+00:00",
+      "publisher": "Yahoo Finance",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlI0TjBBSGkzdG80Zl9NaVRDUmswaEswNzVsNWhCNFNic0RRN2xuQzgtUDRSc0gtSmdrMU9nSHp3SjdvSWZ3YUZqcHA0QUtqYzU1ZHZ3eDJBb0VNMVRiYlNWaEtycUNDZldzWVJTdW5keHF1bVhTYll0SWZ3Q1NZUGdtaG1URU1YNjdKdWtFODBjdWloOW1nVURKNHczaEJU?oc=5",
+      "published_at": "2026-12-12T16:52:02+00:00",
+      "publisher": "Yahoo Finance",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Li Auto Inc. (LI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUGxxaEVqOHgzZXV4VkRGQjdfZGljTnhUeVF1Y1ZHSHpjSFN0V3VKZ2ZyOC1ZYTYweDlBUTM1X0QyUUU0R3BUNzlhclJVdGs?oc=5",
+      "published_at": "2026-12-12T16:17:35+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "category": "中概",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2435,50 +2545,30 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
-      "published_at": "2026-12-12T03:41:00+00:00",
-      "publisher": "Investor's Business Daily",
-      "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "ASML and the MATCH Act: It Wasn't as if ASML Wasn't Warned This Day Was Coming - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeU5KN0FkNjkyYUtSdlh6MThCWkprVVltM1UxcXQ4YjU4UTIySTlvekNJMnVRcVF1M1JJajliMllUdHZubTRiOUFNMkt3NWc3bXN5eUJVdHdpMHYza0FOOXRMODFZS3o3ZDJ6aEkyZW8wbHRYdDNDWUpDYVFMMlc5Ql93?oc=5",
-      "published_at": "2026-12-12T02:57:08+00:00",
-      "publisher": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-      "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
-      "published_at": "2026-12-12T00:11:47+00:00",
-      "publisher": "Bloomberg",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs. - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdDYUx3bXVldWNUQlpFOGllMUJMR3JpajVXVGJUT1A3Yk9IY2xFZDhWRXdrYl9FWGhVdUZ5eFpja1pmTUFPLXI5aWNvTEJHVTR3aXJBTG5UcFZEWjM2Z3BZcTBFbzlNeThybm9UQ2tabUxnM0x1VDhtQVFIakpDcmNUdW91RU1YclpBczVBVmtqSEpaRlluMFlzekNzaGl0cU5BUzlrNDg4YW5RMzFKdQ?oc=5",
-      "published_at": "2026-12-11T23:57:08+00:00",
-      "publisher": "Moomoo",
+      "title": "US stocks end mostly higher and bonds gain as oil drops - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "published_at": "2026-12-12T01:45:49+00:00",
+      "publisher": "Reuters",
       "category": "宏观",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "US stocks end mostly higher and bonds gain as oil drops - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-      "published_at": "2026-12-11T23:32:38+00:00",
-      "publisher": "Reuters",
+      "title": "US Stock Market Trends (December 12): Crude oil prices plunge 6%, the Philadelphia Semiconductor Index rebounds 4.24%,… - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVA2cjk1SzNQN3pBd0NmYTdkeks4RjB0Mk9yMTY1VlItWEdEWXFHVXVWWXU4YldWWHdRV0RRVmRmVmhMd3I5MjdlSnB3VklINU1EZ01HeEtSN1FXS25OLU04ZXZvaDRxU3RLY19zblFFdEh0ZHRvWS1lX0hPRTExTXotM0h6SkJNaTNoRE1jYXJfM3VaVlFTbkYzeUVaSnhwWmxuTkVBcUhOQjJYRDUtZFZwMjAxdjg?oc=5",
+      "published_at": "2026-12-12T01:37:16+00:00",
+      "publisher": "深潮TechFlow",
+      "category": "中概",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "The Weekly Spread: Oil Slide and AI Jitters Fuel US Bond Rally, Dollar Extends Longest Streak Since 2024 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0dtcjhyeF9CQ3hqMFVPVEtTYXhwWnhjWjktNjdGdWUtcjNPeVRfTzhyNlhaNXdNQnRzQWhqSTlVbVJZRVEyMERlanJReU9xNlJuX2NMTzUweEJMWGdNbm8xeG5LdEgzYzhxb3laWEpEZU5UcmJobllYQ2wyYjcxd1ZweEU5TXdBcnE3ZHBsNTF3bUdMUnc?oc=5",
+      "published_at": "2026-12-12T00:44:00+00:00",
+      "publisher": "Yahoo Finance",
       "category": "宏观",
       "potentially_material": false,
       "verified": false,
@@ -2495,21 +2585,11 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnh5a0tVeDhVQTVTTkx1TFl4SkZBMnRxQ2gyeVNLTDBOUVB3dEFiWEZQMDljZVNjQTBkeHFMQUlsSGJDUHExd05pdHEwN3kyRHZocUhZTkZMeFE0cndUVTdpalR1cXB2d3RJaFlXYWJIMHlWc0lwQVRlZDEtdkNGVWY5cmpxUW9QMjdXME16TlQybk55QTNYZ2VEeHBUR01lZ084QTVNY0dZUWZsMXJISk1HdW9tR1U?oc=5",
-      "published_at": "2026-12-11T22:02:29+00:00",
-      "publisher": "Kitco",
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUVlMllaSVFOcTJoLU83U2s5MFRmRkVQME9DY1J2djhucDZOSnhaUThXODh4N2pMV05PMnR6SHNQVzVMVTFDMXRMVVFBU1FjY0tKUUszRnpkcEtyQlNGX0o2cDZMUkNWZkZVa0Nvb2pPVDNJUFBIYVJRSTVoWmVxSmZGODl4RWdhcTlxTU5Kdl94RmtIaHFFZnhmaGlrYzFMLV9zSG4zZHlwZlVYQWQxTEV5ZE1CRlRXSXhzcEcwRFJPdTF4dmYxU2FJTDZnODhRXzZHbEtR?oc=5",
+      "published_at": "2026-12-11T21:41:00+00:00",
+      "publisher": "MarketWatch",
       "category": "宏观",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "SK Hynix (NasdaqGS:SKHY) Says DRAM And HBM Are Booked Through 2029 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmtPLVF4RUl6Ukg4RFg1TjdGNEpQMnB4a1A3SGNjcXNaRnpVV0VQN3FkaHRORW1sb1N6MjNKU0Z6dUdtQ2t2ZUVDMEt4NXZjbzlmVHV0ZDQtSTczYVhONFlfbklFdjRIZ3NIckJKd3hjVWVKank1ejk3QkdKaGNxQnRRZzA3Sl95bEtKTjNhQnFCZw?oc=5",
-      "published_at": "2026-12-11T21:16:43+00:00",
-      "publisher": "Yahoo Finance",
-      "category": "半导体",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2525,20 +2605,10 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX3ZaWjJiV0RMaGhFVmpvNmowdUJELWhKUnlndC1hbVpoMXZkLTYwVDBHLWJFeG5aYVJFZzYxeFJqWHJHNVNyTHhoeVhrRHFQdWhvRkZPZk9ibmVtM0VTcHpYWV9XUzFBb3psQVhkX2ZLZFZmLXRVM1Z3R3ZfSDZ3UEFEekZyWVQ1RHJPQ2lvTk9sRmtjemlCTw?oc=5",
-      "published_at": "2026-12-11T20:33:25+00:00",
-      "publisher": "Yahoo Finance",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids - Bloomberg",
+      "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTDgzYmtsXzFDY0ZqeDJnOEhGUS1CVG1DMVpteDJGcHc0QXFSbXZLUk5JSlFmVlBlemFERA?oc=5",
       "published_at": "2026-12-11T20:23:42+00:00",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "category": "宏观",
       "potentially_material": false,
       "verified": false,
@@ -2546,7 +2616,7 @@
     },
     {
       "title": "US tightens export controls on quantum computing, semiconductor technology - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkFhdXNRaGp6ZEZQNWRZVllBSWxEcjI4RUt0VDdfOXRaRk9XRVZBcG1MajRYZlFtVFRrbERPZktvei02ekVXLWdNWU5qREFYRWJ1YkdITWJmUVp2N3hMMTU5eU5JTjNpQ2V1YjI4MzVYYjRlQTlnNXkycXp2Z1JkZjh0ZnRaOWJvZlVOazRXdEpleTdoOXVvVmN2S1VGWEhoOVpOQnYwbV9OTTVJT3U2LVEtQXk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2traFMtbDkyU1BJUXVKWmNhdW5WLXpaVmJXemFOSENYaEV4UHBaSF94MGVSLWtuN2o5ZkxMcU9tUWx1cGdCRjdiSHZ0enJ0RWNkVlJ5QV9yUU00R0FXeTFDMzNGUWtPc3YtTzVramJ3TWxpY2g5b0t6c1I4WnVFSjVCWFd3ZWNOZ0ZpUmZBZlJPNmVTZmx1WHA0QnlwYnFpcDRCYVVldERIYWd1ZWNZ?oc=5",
       "published_at": "2026-12-11T20:13:07+00:00",
       "publisher": "Anadolu Ajansı",
       "category": "监管",
@@ -2560,16 +2630,6 @@
       "published_at": "2026-12-11T20:12:48+00:00",
       "publisher": "TIKR.com",
       "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Global Government Bonds Extend Gains as Oil Prices Tumble - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVl6MU1Nc05uZUF2Z3VxaTBiX2R0TC1ET0oyLVVwRF9BbnJkYTUySVNTai1TbklOck5mSUZnSFFmSGQxM0otUjVDbWJzWktxX1hKa0I4N0RfT3RUdDNhWWUybUhpYkJZU2d3SWdidF80QU1hYUpQamx3QWdzdnowNWlERUVmNFg2aDlnTVpsV2JaMXRYeE5PR21MUnV5MDd6N0FnU3U3Q1VxQkNIWTcwZjNPY2hlTUNaMnQ1Tw?oc=5",
-      "published_at": "2026-12-11T19:18:48+00:00",
-      "publisher": "TradingView",
-      "category": "宏观",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2595,51 +2655,11 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "U.S. Treasury Yields Steady - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
-      "published_at": "2026-12-11T17:49:15+00:00",
-      "publisher": "WSJ",
-      "category": "宏观",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
       "title": "SK hynix Stocks Fall 8.12% as Buyback Support Nears Its End - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWkwcDhQem5tNmM3QWQwSzBTTTM0b04tUk9ibE9YdWF0NW5IRkVWSEtDQ1cxWElPemZQSkpvbFQ0NGJveE9LY1VBU3FaLXdlYzd1b1pjS1cwejBXcTliOWRpQk02MU5Gejd5WEQzUGFVdzAzMEhjc0JWWWpvNkRvQUwxeml2cEhJUl9sNldoM3hVeHVhYmF6c2dDd0ZFSFRRRW5nOXV3azJ1WEZHM2YydGJaa2RxRGpqdXc?oc=5",
       "published_at": "2026-12-11T17:46:24+00:00",
       "publisher": "TradingView",
       "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Alibaba expands cloud footprint to Turkey, Finland, Netherlands - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY1ZPS2J0QW5CVFc5eTUzZnhYbGdKa1VSMHlucTNKVHkxem5WMUxPc05vTC1jYmFvbFY4Q0JtMGJkdVRWVEZxejRka2l1eEUyYnBIOUtBTmcxZ3hoZ2J3c29GNTVIX3N1Y21oWXR6c0VMUGpFS0E4RW1hMEhXTEl3bm10dFhGd3lBbnJ1N2xzcWlpRjdyNlk1blcxNDZRaVhvd1NYckd2OGhaX0h5VUI3UXkxRQ?oc=5",
-      "published_at": "2026-12-11T17:08:59+00:00",
-      "publisher": "scanx.trade",
-      "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Iran says it seized US underwater drone in Strait of Hormuz - US Muslims",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbEFOSTgyUG90SUp0VlgtVkdyYTRoeVBwc0ZDYzJPcWc2RkdhMmhEeUl6NUppbUtLU3FfQ0paZ0ZUQ1B5OW4yYUpqeHNVRVhvdUFvcHBlSVdobkZ4WlJDdVlMUU9sOHpTQmpORTl2N0NfY241RVpiZVc1MTJkaHlndWtIamptSmx6WUFPdEZoVkZzYTdzWVpvcFlCRHk1Z9IBrgFBVV95cUxNVElDVHVZMVdYS1ZxYnFidjRBbHBHTllERDUwV1RoRW05WUxGeWxobTEweDdUTmtfcDM3MnBpMVBudjZzb0w4MFhaRi1kNUFmVEVZMGV5cHVmaWRYVkdSdHB5eGhSUlgzeHgzZlVLMk9Zd296dzB6NGFtbXJmWUJ0c2M2a3NSYU9kWExDZlMtWW8teFJsYVFSRXV4Ujd3VWFQVGxWYTl5N3lnNGdKUXc?oc=5",
-      "published_at": "2026-12-11T16:59:14+00:00",
-      "publisher": "US Muslims",
-      "category": "监管",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXcyaVRFNlN2ZkNzaUJtUnE3cGd4dmxtT1d1V19ZXzVROGY4NUZPZ0dFS0M4UW5qTW81Vl9YelFwUUx1N2Qyc0dCSGJnb3JENEVpeVE2RHZVa25hU3ZnaEQwRWpjTk45aUZGNFFsWngwS0RHbU5aSmF3djBOVkxRV0o4NDRUTVA4TmowMWhmaGlSQjdvbUE?oc=5",
-      "published_at": "2026-12-11T15:05:00+00:00",
-      "publisher": "Nasdaq",
-      "category": "科技",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2665,41 +2685,21 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Real World Assets (RWA): Top Tokenized Assets by Market Cap - Coingecko",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ydkViTHdfSkhRYkJuWEJqcXlzdjl2MjNoZ0M3WnF0WU9WRGZrVENuY2FkSU5fZERvbGVoNVpvQ183RWE1aFdR?oc=5",
-      "published_at": "2026-12-11T13:06:28+00:00",
-      "publisher": "Coingecko",
-      "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations - www.stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUk1MUwzb19WV0FvakFaa2tDSWNBNEswNFJuVUExWXJabEpGMkpLVW1lR0ZpYXk2N28zMXpvYk9DX1VMZ2FpZnJZbU05Zm9fUGI3R1phQUJWVXpZUGs1ZFN5aEdqWkg0bHA4MFZKbVhPbFAxNE1qVEtBOW5CeGVlTnl1R1RpUDFzUWRVQURscG9DWG5rVkNSSllweVI0aVh6Qlc0UUZYdGl1a1E?oc=5",
-      "published_at": "2026-12-11T10:46:53+00:00",
-      "publisher": "www.stonex.com",
+      "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFlJd1AwdG5rUWJWb2xONGVzLU02Wi1wZnJ5SlFJbVEzWlE5bzJwTlRlV0U5Rm5fUmFjLW45RFdocm9QWlc1eXBCY0hFTzYteTlwbHlHcjZ0X0dnQ3p1QkNrV093clpZRkVxUTk5LUxYOXJyTTEzcHYtc05ZeFlkaUs0LTI4Z3Y2aXZjaUptdlBwVFVSMmdoZTZvaGRVMG42c0JVMjFkYkRZeUNkNEdNa1ppbVZVZFFV?oc=5",
+      "published_at": "2026-12-11T13:51:20+00:00",
+      "publisher": "Kitco",
       "category": "宏观",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "iQIYI, Inc. (IQ) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tbXAyYmJzaXhGYTVNT1g3UDgtMGM1S0l5a0dGeW9qcG83dXRJTFBaaWNrVTk3a2ZIUVgyUXBRUVpTUmUwQzU1Ny01aHhDb1U?oc=5",
-      "published_at": "2026-12-11T04:29:11+00:00",
-      "publisher": "Yahoo! Finance Canada",
-      "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Defense Export Licenses to be Accelerated - Sandler, Travis & Rosenberg, P.A.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNvX1lkbGtFRldPWnFIcmNoMlg1VTRuNWZFRHRCaEFUbmx5aVN6NjR5Y2dvOHcyTHZoNXB0WG90V1dJLUxqYUJ2amlmbXFVRmpCQUJIQ1NJblgxN3l3Wjc2SENMSmtKeEFTSk82ZUpKeWVwYzJQcDB0c21ZZkhxTTJwRmJKcGhWR1JrMmFfbzcwaDVPb1V0U3JQckNVc0c0QlZFYmp2SFVibkJjcW9iMGJnTQ?oc=5",
-      "published_at": "2026-12-10T20:45:44+00:00",
-      "publisher": "Sandler, Travis & Rosenberg, P.A.",
-      "category": "监管",
+      "title": "Daily: A hawkish Fed, inflation, and AI concerns weigh on US stocks - UBS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0xObzN0WUtNRTh0Z280X19YLWY4YWVrYXd4UnBfNW9FTWNZNi1qOWkyOVBqcU1WSWR6RlQ3enJGSjZpVzNoOUpmRGdvOXU3aGdDaWZJSUJVeWpVYlFLOGlhZ251eDdUaGN6ekpEZXJvbExyNEZjNi1nUDY2V3h4cWZBTzA1endVZU9wY25qb2tibmpPWUpYWGxHZ2Y2d3lTcEtIQnpnYjJwbnJINUtWLVhVTEZiZDNuTkhHME5rMA?oc=5",
+      "published_at": "2026-12-11T11:21:51+00:00",
+      "publisher": "UBS",
+      "category": "宏观",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
