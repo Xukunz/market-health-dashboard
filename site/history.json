@@ -496,6 +496,13 @@
       "semiconductors": 55,
       "coverage": 85,
       "methodology_version": "1.1"
+    },
+    {
+      "date": "2026-12-22",
+      "market": null,
+      "semiconductors": 55,
+      "coverage": 45,
+      "methodology_version": "1.1"
     }
   ]
 }
