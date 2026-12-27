@@ -1,8 +1,8 @@
 {
   "meta": {
     "status": "ready",
-    "generated_at": "2026-12-26T02:56:30.408511+00:00",
-    "generated_et": "2026-12-25T21:56:30.408511-05:00",
+    "generated_at": "2026-12-27T02:31:21.310893+00:00",
+    "generated_et": "2026-12-26T21:31:21.310893-05:00",
     "market_data_dates": [
       "2026-12-24"
     ],
@@ -2341,21 +2341,11 @@
   ],
   "news": [
     {
-      "title": "Billionaire George Soros' Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26% - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEpyYU1fOHc4cFhIZFpYNmFUMTM1bEdBOGFIQkJja1RMYmVJWEc1TXF4RVkxR1FHWTBXaDZ1ZEp0RWxWekY1OUxrTzFVcUgxT1h3anBvOXo1TXlsRWM3NFByWTA3QUVTY00tMnRvOGZudGt4RXhzOG44TnFpbVhCUUVmc2djS1BSVFJxaUFFQXNrTVlybk1YbWt1QjAzMk44TVVtMXBYcWxlcHRNTGkzazhMQTRaa3E1N3plMFJNNUhuYjFMVktvbEM4UGZnV2hWbEtVQWdzODVqZVkxei1EX3gyNk5Dc19QVjhJSVl4blU?oc=5",
-      "published_at": "2026-12-25T21:48:00+00:00",
-      "publisher": "24/7 Wall St.",
-      "category": "科技",
-      "potentially_material": true,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkJFS0tVZnVFY0dHVzZFb1NERThiellCM2xKS2JRcTJqTE5LWm1MWGp3T2g4ZFMyZmJMVXlsc1hsV2l0cVBxUzAtSy0waG0wZm0yWXdNamRRdEo3MVJEX3ZoSWFKTXU3c25NUkVPYjM3aHl1aEN1RjVzaTlmOEtRYmNYNklQRHdDM2NaYlJySGxaaTktUWxNLXpoYVdlS2NnMUM0eVFhbzRhSzdLSFJQUjU4YlIwU0g2QzhB?oc=5",
-      "published_at": "2026-12-25T20:28:00+00:00",
-      "publisher": "Nasdaq",
-      "category": "科技",
+      "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
+      "published_at": "2026-12-26T00:26:00+00:00",
+      "publisher": "FXEmpire",
+      "category": "宏观",
       "potentially_material": true,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2371,21 +2361,31 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years… Nasdaq Hits Record High - www.theconnectmoney.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONzk3WEU3eFVWakdudnNGZERWdEhlMUQ2MVZnX0pSX2dtYjExWWw2aHV5a2J5dU5Pc2lkYUpjWF9qLV80UWptU2xyOWM3NTg5SUhfNnFuTXNsMmNjNU9EQw?oc=5",
-      "published_at": "2026-12-25T05:16:00+00:00",
-      "publisher": "www.theconnectmoney.com",
-      "category": "宏观",
+      "title": "MSFT Stock Quote Price and Forecast - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQX3dUSG5UYjhqVm1nRmNzS2pFY0VvMjFRVlQ0WWk0RzFlM2NQZ1lnR2M0b1JKOUlFRU1KZTllYnJfODBUd0RKQ0FzT2o2SmFJ?oc=5",
+      "published_at": "2026-12-25T03:36:03+00:00",
+      "publisher": "CNN",
+      "category": "科技",
       "potentially_material": true,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "SKHY Stock Quote Price and Forecast - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YX3luXzNQYkVaQnFfYTQ3OEI1NENsSGlHT1lnOVdtY1JXMFhDMG8xTE1ETXFIQld4d2hvY0ZMUTV6elJaMF8yc21UZ19WOG5X?oc=5",
-      "published_at": "2026-12-24T15:28:51+00:00",
-      "publisher": "CNN",
+      "title": "Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnFvajFSTEI4ZTNDbWtFT21WWUJWSi1Kd1Mya1pMa3N1ZGlCSGlQWS1rRmtORFlqd2tiU0FFQkowT05tN2FjUnlfR2lpbUVOUEtMNmlBbk1hZWtOTFdYRHFtT1U1Y2lrcmZtSWdtNlZWUHRVOUNpd3d5UjhJR0JWUzA5ODRzU1dsNktVQlFrU2FOYjVVbVlaX2xZUUpsb3VWY1UwLUJCWUFoZjRiWEpXUnBiTWZnZmFEcm5oWDRaWkVqODJsTUhHdFJVaEg3UTR3enM3bnRETl9UWjlvRl9v?oc=5",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "publisher": "TradingView",
       "category": "半导体",
+      "potentially_material": true,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+      "published_at": "2026-12-24T18:56:41+00:00",
+      "publisher": "Bloomberg.com",
+      "category": "宏观",
       "potentially_material": true,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2401,61 +2401,191 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObnZGbnNaaW5ZVjh3RVNJY29mMWhXTlotQ2dDUUZFNDROc0hfUHM4dUVSMmd5cXNEZmloZ2hacGFxMlBoN09kOFhlVE1sTlZoTGVCQmRnRkplM25tMXNSb3hNbWY3WllHR2ltYTgwaEpveXJuSEo4bGdOSy1PT2R2YzJfLVYtM2xNTjNjZ0xNWUtEamtVSGRUSjlRaUY4R3NYdDVXSjM5c2VrdjBaOHpEMWdINUhrT1JjUExLclVjSGVUdlozZEtuYTkxckZoejlhOWJJUDdncmpXNF92VlNBdTV0a2Z5QVVKVHV6amlWVE1kTko1TGktODBmYl9NeGlFUHNKQ1BFaFJic2czWFU2MUpUdDR3Z01TZXVaVUFncmJpMHVDTXVNTlppT0pVUlE2a1VfejdtN00xcFpC?oc=5",
-      "published_at": "2026-12-23T20:52:00+00:00",
-      "publisher": "GuruFocus",
-      "category": "半导体",
-      "potentially_material": true,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnVNQVhBWVZkMlZCYkYyZnU0NGo1dDVPdkVjVWdyck5nbE1sRXdmUzhBR0laUTctcDlkUEJTMExMRV9VR05IZTlxSUNGSFAtd3JSUElmaFNfZ0x4R2pFVEN6YXI2YmJjMUNwa3ZabEh5UDJYOEtsWVV4R1VORnpSODloa0FuUWF1WDNIMmdrdklQME1sZkZHSzZpZFNyZmFNdVpfbjlrNllfRWFuaTlnR2ZkNXFQZTJuM19sa3FvN3VYblNBcFlvdkRmNk4?oc=5",
-      "published_at": "2026-12-23T20:29:52+00:00",
+      "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVN2aDN3bHNVVGRvWlRrTkpmbldzR2MwX29Mb3R0cjNSa3l4YXV1YlVLMHhyRy1rZk1Gd212eUR2WHltaG5OM2psVFNEaWF5TnVlRDktOUR1TWVkbXNhTjRBZVZiNk1GbEdwOUJnS1pnaWZmU2thY2lfbmdjb19MUEZKeWwwWjR4U0Vld01kQ1JrLWNaWlhjMFhnZWhxS25UN3NfWGc0cVNadjJuNmxILWNnS1g4LXR4U1h1QkZsTnp5NFBMcUZDUVM2R3Z4MWR2MmJSLTYzaF9fUUJKR21ienpnTVpoRWhZRVAwQkw4VzE?oc=5",
+      "published_at": "2026-12-24T09:34:08+00:00",
       "publisher": "TradingView",
+      "category": "宏观",
+      "potentially_material": true,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Nvidia's Share of HBM Demand to Plunge to 43% Next Year; Samsung, SK Hynix to Clash Over 7th-Gen Leadership - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VeGJQbmVoVHJCZS13TXlUbG9UYXFzeTdSSFB1dWpUSGFmNS1PV2lnMXNrWG9keVdEOFBQOGlfNF8yWXh4N2t0OVBoRHJRQmVOeHU5MUtzSlJtSGNqRC1ZRzNfNVNLaVNrVXhfcUwxNVdUQ1Y1Y3c?oc=5",
+      "published_at": "2026-12-27T01:35:00+00:00",
+      "publisher": "BigGo Finance",
       "category": "半导体",
-      "potentially_material": true,
+      "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "SK hynix: Why 3x Earnings Is Not Cheap (NASDAQ:SKHY) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUM3MlJBekVnZFA1TllIWDE4LTJfOTZSeml4MHRMX2hYaWZmVGRVVTNlQjNMZXVCSHVvbWh5VG9LaGFCSEdiZXNHcWJDNi1XbzBiWmZDOUlOZElzeTdnR1hsNWRKYnB0VWRNeVhJcmliRjlkc3p3NEtjNTlIQjNIbF9VN0c?oc=5",
-      "published_at": "2026-12-23T19:24:32+00:00",
-      "publisher": "Seeking Alpha",
-      "category": "半导体",
-      "potentially_material": true,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Intel's $22 Billion China AI Chip Opportunity - Intel (NASDAQ:INTC), NVIDIA (NASDAQ:NVDA) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTlnYkRnaE9jMFYxZEtOWG44SVZFaEVEMXRxb3JMN2M0VE5BYVA2OTZHR2l6ajlPdHI1Q0xvMG11ekxOTVV0RjhpTmpfNEN3Zlozbm9qSEtnNVo5djhVSmtwUFNfc2kyUHBRRE5IdHFxX1lzU3p1SVNhTm53Y2tpRmNKXzlSV3VIRmU0TmpVNnVRR3A4LXcyTk53ZFM?oc=5",
-      "published_at": "2026-12-23T17:58:14+00:00",
-      "publisher": "Benzinga",
-      "category": "中概",
-      "potentially_material": true,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1JMRFhNaGpaYms4X1U3QndJejJLX05CaFlkQzFEcjB3LTRQMDJEYWFWaF9pckVVUm04RWNla2ozS001RVMxT3dVWWF1REs3R3lyd0hIdkpSQ1lXRWVHSjNnRmF3NlJWbW56a1IwUm5Ha2FTcTM4RUphQld6bVJ5c3AwUFA3WGhibkFMa1FfYk5yUQ?oc=5",
-      "published_at": "2026-12-23T10:23:00+00:00",
-      "publisher": "The Guardian",
+      "title": "China vows to retaliate against US chip export controls - Bangkok Post",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWdib3VkZzZNbkFyWXg1NHVTekdNNHZZLTBhVXpQeHN0T3RFZFZGXzBQQXJPNXR0aVZMYUZQWThuaElwNnhSZWFYbk9EbWl0OThOSTdZSTBJeDRUV0RhN2sxcHZZVk5oYjFlUGFFbk5YWkxmR24yMUxVRTl5U252Y0p0RUt4bTJJWUctcVl2SnV4TnFSWFJialp2d21sZw?oc=5",
+      "published_at": "2026-12-26T23:29:00+00:00",
+      "publisher": "Bangkok Post",
       "category": "监管",
-      "potentially_material": true,
+      "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmUwaHIzdDF4UXZTUFdnS05nUWdxcUFLUUpmTHJzTzlWNS1SR3RvM3hRVlJuOEVpRS1IV0tpdUxPV1d5V1h3bHlBX3lOXzg3T2hzNURhUkVDZ0VPTlZYMU95anBUMldMaGtVMzUxRnFBdUVVOHNwMFNPVVV0cWM5UDBZNmIyOE96UVV6Yk40ZHlqZmNNWC1iVWVXV2gzb0NmcGFTUGt6Z2JqUmFI?oc=5",
-      "published_at": "2026-12-25T22:25:01+00:00",
+      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+      "published_at": "2026-12-26T23:15:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Mark Cuban’s old baseball card rule meets Amazon stock investors - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTRFV3dKT3hIOWJpdWNtR1MxVUdjTnRMT19HOUZKWVZIWmJjUzdLMXNNRTdYT2c1RGRTLUNVUmZFVTBsS05mYmhXUGZVSWpYVnZ1dHVLalVsc3didlpqeE1obkpVSEZHSGthNms4Qk5UUGNkcWQ3SFhLSXVzMkpRWE1WUmY2OFpNWDVzQVFENVNrRVdheWhERU16Rjd3aDViNU5ZeFFFTDBzQQ?oc=5",
+      "published_at": "2026-12-26T22:37:00+00:00",
+      "publisher": "TheStreet",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "‘$1.9B in Daily Operating Profit’: Samsung Electronics, SK hynix Face a Fourth Quarter With No Brakes - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VT0F0WU9mOURlX3J2X29KVHBRZkxHV2NWVzloNE1kZHdPVFU4LTR4Nnp4UEdvUU02MlRqQVBBbUZaLUlDY3YtQ0NyZlZScGN4VE9wMnlB?oc=5",
+      "published_at": "2026-12-26T22:36:03+00:00",
+      "publisher": "뉴스1",
+      "category": "半导体",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3kza0taNVpiVXd6YWhzXzJBTWNNYTEybUJnU192SFZMOGNzaDV4aDNVV0Z2SWlqWW9ZOTB1Y0xMeVRhajNrcmY2OHQtSFZicEFyc1E2TXRtSjNZd0pOY2NiYTBJZVZUN0dXS1JhcElabURTcUl2aHBiRl9XdDdnT3g3NXNYM1F3LVlGdkJMMlNkYVl2SmF1ZHhUNkdLUTh5X2JzOWxuV19BcGZfQlBaOQ?oc=5",
+      "published_at": "2026-12-26T22:35:00+00:00",
+      "publisher": "Nasdaq",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNERmeE4wTlF0eEJqU3o2TnJmN1E4a3BDbWVvRHE3NlUtbDN2VExmcldGbFF0dHRUSWNXbVlyX0VxcnlhQmU0NW9oZXFjVnRvUlMtWERsdkhNelBFT3dYbHhPVEdZVG9HSk5zdmpuXzJyU3VPcW9WdmRoam05X0p4OVhQcVU1eklVa3F0dmNlaXNDR0Y2WXYtb2Z0TXlGZjQ3OUZLQnN4Mk5ZeXBtN0N5NnNEWXJsWi0tSmo1RGszNzFXWFFSeDRSWTQyS3N0S2c?oc=5",
+      "published_at": "2026-12-26T22:24:48+00:00",
+      "publisher": "TIKR.com",
+      "category": "半导体",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnpXZDdleXdTZnhlb1EzY0pIdWZGTkxtWjV6a3VmRDNGRm1DaEludHA3X1VzUkxFeHdDU2pINHdTeDlSX0ZPVnM1b055SGtWdEg5UVI2S1hxZmppY1JpV0h6eXBSS3pkZE5IMkVOLVpNNFVBUDk1cDlzakxmeHp4ekRacXpjWGJmaGd1TFNZUk5wdWNCVzNQYXJmYk96VDJhNWxSQzlsd1pmZk9kd0NKcXNld1cxX1R0aE9ubDBUbm1NdHZxcmtfRw?oc=5",
+      "published_at": "2026-12-26T21:16:16+00:00",
+      "publisher": "Barchart.com",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1NpM21uVW0tVzByY1ZFZVNUOEt1ZFZYcWFTZXZ2WnNHZkl2alZkd0tqMVJiVDlua0FiY3IwMjFaMTJ1c0hSNkZYcnRUSE1WcEo5WFhWMlZBVHVqdHhhamZDRnEyeVU0XzJfVXh0TlFHd1lDRG9obmdvZ3F2VXdIWkE2QXNmeVdmdHA5RVhWQkw2cXVmMzFXeFVQWmhCWUpVcHpYQmtnZmNzUlVnRS14UlNMakpaTWh1T1ZJbmttaw?oc=5",
+      "published_at": "2026-12-26T19:38:00+00:00",
+      "publisher": "Nasdaq",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Why Apple Stock Is the Best-Performing Magnificent 7 Name of 2026 - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQTBDRVRZeXRDbzFVQW41NTRjcHdiUnU1X1NkOE1zWVd2VEl3dS1meURoYXNWQm13N20wMXcwZzlBSDY3Mm5jSzVqVXR3RUpVdmp1aXpIWVlFd3Zoa3V2UmJHX1J3SU9JS3VaRm9jbi1VYWhoVmtJcU5aTEhkQk96bi1DMkN2ZlBlTE5ZNlRQWXpwaXJROFNud0U1ODc2UmR6U0JXbnFNc3JicXBwb0RwNTNaMHZQb2Rub0NhdVZGWQ?oc=5",
+      "published_at": "2026-12-26T19:30:08+00:00",
+      "publisher": "Benzinga",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbDJCOUpjR0wwSklsSWs5OUZyNl9FR3IxTVMtYUNub2Zua3F0ckJIeWp0ZUxoVmNzQUNYUHdZeUJMTFMwd1ptdFVSdVY0ME5EM2RBZTBUZVJ2bWpaZWRuQ19iTmJNcy1ic3hteGVxSmtFeGlqdklNVHVtQWY1N01RUmRjZlNSQ2I5QU1HX05rM285dUFxcG9RaVZDbWVYY3V1cjdKZkNsUmxEME9WWmktazRTQ3pjNjdLZTlISklLbnJqNmZOa1RjaWF3?oc=5",
+      "published_at": "2026-12-26T15:38:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Chip Export Bill: Can the US Stop Other Countries from Selling to China? - Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UEZmdjY4NG9meGxUUGdlcmpZbWJxWVlMVkVwUXZDWEwyRFpZWkdlYXB0N0pPWDRtbFdiSWQ3cklhQnBsazhVbFVEWVRtcmY5MjRqOEVnSkxkdnRlR2JaZGs5dw?oc=5",
+      "published_at": "2026-12-26T12:45:24+00:00",
+      "publisher": "Diplomacy and Law",
+      "category": "监管",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Should You Sell Apple Stock Like Warren Buffett Did? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTY3QmRiYVVELXVDR3lrQkxzLVRoQlBYbGVCM3c5X1lFdjluMTJVd01mclE2TnRPS1FUYVd6WFRWUF9TTGtQcTlxUmdhMkY5MHRfV2djOXB1Y21JRklrRTVKaXhfRk9EczlvYXNQVGpmYWNLZmtrR0lUU2RhLWxTZzJIRWRpMWl4dm9wUnRtUUZ3MHdXdkZNRGVB?oc=5",
+      "published_at": "2026-12-26T11:27:02+00:00",
+      "publisher": "The Motley Fool",
+      "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "Baidu, Inc. (BIDU) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Rc29KNU1nUENVRDdXaEl2MjA2UW9yenhvZUpKLWFoR1NsMVBpU09vZnl1UmVkRVVDaHhWWnE5X0VtSnFVS2xybWFweTBqN3NjN0E?oc=5",
+      "published_at": "2026-12-26T09:38:54+00:00",
+      "publisher": "Yahoo Finance Singapore",
+      "category": "中概",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "U.S. and China extend trade truce through July 10, 2027 - dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PbXpqYWlJempsekJkSjQwOWFCLXAxYkIxSTFZWlQzRUR4cmZpNU04RVZSeE1mdHF5Nl9LNTdubUhlZ2lvbGRFQmFkT0o4X0lDeEtPcDNZZktNd3d1cnc4cW1PQ05wY0FfNkR2ZDNRNnVmTDR6?oc=5",
+      "published_at": "2026-12-26T06:36:08+00:00",
+      "publisher": "dukagjini.com",
+      "category": "监管",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "[2026 Stock Market Record] October International Edition | The AI Growth Bill Comes Due… Cash-Flow Fears Shake Wall Street - www.theconnectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrenRUcHh2T0NTYWs1YjBQRkx1aHFSWGc5b1Q1UTFhdy1pcDhMcWZTOWlaMHJwbmRQV1JLam9KazRkaU1PaHN6aUtqMVl0R1VMY0ctbnFaYVNOeXlFZkxKLQ?oc=5",
+      "published_at": "2026-12-26T05:17:00+00:00",
+      "publisher": "www.theconnectmoney.com",
+      "category": "宏观",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "META_TITLE_QUOTE - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+      "published_at": "2026-12-25T22:31:58+00:00",
       "publisher": "Yahoo Finance",
       "category": "科技",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "SK hynix Inc. (SKHY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10NTZYYzV3dG5kN2Jrd2g0WlNvUVFUTGFPQ1NFYmo5R0dfeTdQaXJpMjItakRhUTRPVmZVbUp2MDVnSk9WWnFzXzVNN05qUG1jMFE?oc=5",
+      "published_at": "2026-12-25T21:58:25+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "category": "半导体",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2471,81 +2601,31 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFFrRkVwbWZMQ3d5NXUycy04Q2xKenhGdEMtRktoLWQ0R0dUMWxvbmVfUFl3aHFOdWVvN3ZPeGU5dFhPTTZyYzJIbWx2aU9ZSFc0SHREM1M2OVZDUmdpMGMyUWhSbUlDdVRkZzBSd0stYi11OU9QWXVjMExQaW5IbFZSMUtLY0haMmpTVk9oWXFfd2JYR1h0NFpQRjdiX3NDeGZ1MmY2ZVNCQWxMREhaQjVB?oc=5",
-      "published_at": "2026-12-25T20:11:00+00:00",
-      "publisher": "Nasdaq",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-      "published_at": "2026-12-25T19:49:00+00:00",
-      "publisher": "Investor's Business Daily",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmRBckpTRUwzQmt5SEQ1NmM0ZjIxTVFSRWdhaTgzM08yWkR3TXlrLUxtQ1kzSnYydGxPeXBlQnktUm5HT1d5RUQ5clVoUG1YRm8wQWs1OTNtMFZvdGhBTEhtdzA5Q2E1Tm8xNm5CSHFJaWZpVVZEYUFmU3M1ZDVZeXQ2VHN1VWpjSDN1N2lfUS0?oc=5",
-      "published_at": "2026-12-25T18:03:01+00:00",
-      "publisher": "Yahoo Finance",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Nvidia’s biggest bull resets his stock price target for 2027 - TheStreet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVh3aXZwLWIzZ0JIZW5OZXJzWkE3dkhncjZkS0x4c1ZOTG1jSGE4ZkNMYjdBMmt1QVhpbk12cUJ2ZGg2c1hkaV9hbVRCTjZCbmU0QlBVM3E5c1lqdno4b2p3WFZyUC15VlJCdEl6a0QtOWFNaWxHUWdvOVNYaW52UWxPWmVrSElvUlEwY1NlRC1VX0t6VnlYZldLdGViTm5qbmc2NQ?oc=5",
-      "published_at": "2026-12-25T15:17:00+00:00",
-      "publisher": "TheStreet",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "SK hynix Inc. (SKHY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10NTZYYzV3dG5kN2Jrd2g0WlNvUVFUTGFPQ1NFYmo5R0dfeTdQaXJpMjItakRhUTRPVmZVbUp2MDVnSk9WWnFzXzVNN05qUG1jMFE?oc=5",
-      "published_at": "2026-12-25T13:57:56+00:00",
-      "publisher": "Yahoo! Finance Canada",
-      "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Is Nvidia Stock a Buy Right Now? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50SkJlRTZPeFV3bVNtSDF4M2VaUlVJQVpiQjV0a19CVDdTTVZQSV9IRElldzhDYmJjQkZOYnZvMEczTEI1cmJXMkFYdkREWnZhVVkzWV80NG91N3RWdUpRcUJFVk9RVFdkNGRlRXhSMnhFaGhKNWt0dkdTbGZMZ3c?oc=5",
-      "published_at": "2026-12-25T11:00:03+00:00",
-      "publisher": "The Motley Fool",
-      "category": "科技",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Prosus N.V. (PROSY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qVFNXazdqX0k2NmV2bUZjMjRVTEt4bmUyRVpJQTVPS0NJZ1kxMGVTOUc2UEZjZ084S0NvcnhMQnQxU0U2Yi1lZ1VYcDhzZUZXNU9V?oc=5",
-      "published_at": "2026-12-25T10:50:13+00:00",
-      "publisher": "Yahoo! Finance Canada",
+      "title": "Real World Assets (RWA): Top Tokenized Assets by Market Cap - Coingecko",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ydkViTHdfSkhRYkJuWEJqcXlzdjl2MjNoZ0M3WnF0WU9WRGZrVENuY2FkSU5fZERvbGVoNVpvQ183RWE1aFdR?oc=5",
+      "published_at": "2026-12-25T15:27:44+00:00",
+      "publisher": "Coingecko",
       "category": "中概",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "SK hynix Inc. (SKHY) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11cm9MY3lEMWNhZUh3Z2VoTjV6WTlhaVVHOWpzOUV4VDl5YVlRbVlTd3dXMzRLZ2VFaUxlWVdxaXRMVDAwVWI5U3VxSFNFWHd4aGc?oc=5",
-      "published_at": "2026-12-25T09:18:21+00:00",
-      "publisher": "Yahoo Finance UK",
-      "category": "半导体",
+      "title": "China warns of global economic chaos over US chip law - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+      "published_at": "2026-12-25T14:01:20+00:00",
+      "publisher": "BBC",
+      "category": "监管",
+      "potentially_material": false,
+      "verified": false,
+      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
+    },
+    {
+      "title": "China may leverage rare earth, chip dominance against US restrictions - A News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVPeUJxaTRmNzhjMWFwbjdhM3U0eExOV3ptaEpja3BWUzFVY3ZwbVFVYmVoNE1wN2pTbkxpOWIzV3QweUxXeW0wbDZQSmJSaTRoOEZzYlpNN1lNZGVZWW03cmx5LWszMEFkd2FLbUdleUVMdW13RGpYT3RLUVdyWVNUT2dzOXF5Tmx1WGJIZzdmRmxYRG9jaUJjQjY4ZVhIMG1EeHI5dDBHa2ZDTllJ0gG0AUFVX3lxTE56blNmNkFnanBZVmVkVDdNdGZ0d2p2M0VUeThONXZGYkVxSHF2OWJLTm9LRW04RGU2cFhhbnNjcXVfX2JoTFAwWHVod2wtczZZaU4tMmZ3bkdCV1V1QWNHWlpOOEJPRGtpUzF6Tkh2X0dqdThWRFg2ZDVsczMwbktGcnVYRTZwZ2h1dXpKUUNJV1BZTENfUUpvVDZiSWIycllEMUNELWdtcWNBbDZiVFIzaDlwcA?oc=5",
+      "published_at": "2026-12-25T12:35:21+00:00",
+      "publisher": "A News",
+      "category": "监管",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2561,31 +2641,21 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "SK Hynix (KOSE:A000660) Stock Still Looks Like A Bargain As Its 9x Run Continues - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGFrSHVSRkNVcE1hV1Q0MHVQMndnd1hpLVB4SEdVSkFGR2FyYnhlX0tzQlRneHkyUTJTaF9XVlRBbTNjUzJaMFNCNktsZUpkSmwzUnkzeHExcDl2WFhpaHBQN2tGOGQ5Y2VkUGJHb2kxN05FUlFyM0R0MFRNNUFoT2NfVm92aDh0SVZXWk5sR0Z0QkJac3J4bUpZYzZubEdzVFI3N1dWWEJmM3hLTzJnTkNyLXg5UnVlQndVaWF5ZXBXY0lIMVhsSkRwa1FVYUdfcGc4bUdtQjTSAd4BQVVfeXFMUElOZV96Z1dENkhNUXZQUHJwd0dnZ0E1MGlUVHl5MFFlNG9zNHRmODRKVW5SZ2JMV1VabEJlNW1WV1psT200NllTS1J0TExWandpcTQ2MGhzSGlXVERCd2lYMVZzb0pscW9vVE01dXlHRnFaZmtyZjhxNVJYSTk0QjUxUkF5R09iRmU0Tk1KMGUxYTg3ZGplZE91alcxZ2VYRkhsa2FHd1dyS05JMHVnSUNnR2lNR1FzWXNDYVFkV2pWQUg3b29TRGNqM3RfLXJHcUtUbEhXVE1JQno0cTFB?oc=5",
-      "published_at": "2026-12-25T05:12:25+00:00",
-      "publisher": "Simply Wall St",
-      "category": "半导体",
+      "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUhpcW4xQ0MzUkZ3TC14Q2pVWTJtU3IxdFZxdmp1UF9DUFVaQk5GTWJfRHMyTjh4ckhuVU85VlZxcXJVOU1BbmdGMmZidHRfbC1ORHYwSTNDbEhvY2hqOWF2cWR3NHN3TlNuLXlWZ2cwRWk3cU96NF9JUGhtajVpZkhLT05vWUR0b0ZaVGQ3dGZ6eDNFdkVUaGVnMnFXNExUZkM5ZWtVOEJIeXBhM3JTU2Vza3ZMUGJBQmhYd2NTQkZkSWM?oc=5",
+      "published_at": "2026-12-25T02:35:00+00:00",
+      "publisher": "SiliconANGLE",
+      "category": "监管",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Real World Assets (RWA): Top Tokenized Assets by Market Cap - Coingecko",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ydkViTHdfSkhRYkJuWEJqcXlzdjl2MjNoZ0M3WnF0WU9WRGZrVENuY2FkSU5fZERvbGVoNVpvQ183RWE1aFdR?oc=5",
-      "published_at": "2026-12-25T02:00:39+00:00",
-      "publisher": "Coingecko",
+      "title": "TotalEnergies (NYSE:TTE) Goes Deeper Into Texas Gas With a Three-Train Export Alliance - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0xRWklkZkVUbHhhbHZ3eW9KT3BvTnNNbENZWW41LU41cnBJMklYS21qRlV1bDI5ZlB4RklHSEpwQ185ekY4UzJnaDBFRlFicmh6cEpEc1RPX256U0htUG92TzVwRnZwS0FESy1Lb0E0VkN0VUdNdWNqZXVBYV9qNjBzZWU0cDFoTVhoMmphcVJidFM5bjV5TXJJQkxhQ21lVUVlQU5SMlVrUWF6aE9fYkZXYzJGTE9CYlFORzl0M1FpQnMw?oc=5",
+      "published_at": "2026-12-25T01:32:00+00:00",
+      "publisher": "Kalkine Media",
       "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5",
-      "published_at": "2026-12-25T01:26:17+00:00",
-      "publisher": "Yahoo Finance",
-      "category": "科技",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
@@ -2601,91 +2671,21 @@
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5",
-      "published_at": "2026-12-24T17:43:00+00:00",
-      "publisher": "24/7 Wall St.",
-      "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Masayoshi Son's Robotics Portfolio: 2 Nasdaq Stocks - SOFTBANK GRP UNSP/ADR by Softbank Group Corp (OTC:S - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa19jX2lQVG5fZlFBaWw2U1kyZDc4bDctZ0dpaGxYbkI2M2JhdmVCQ1N0YmlGWUhlNXhhZUhLamdtOFdZM0R6R0N5dU1fZHFrUk02TmNIWDJmdWg3VU5lZTJCTzRCQ0x1Q3MyLUp3eTVMQkhwQWUya2c5aXNnNlpqMWRqbndoQ29tc01GTGZLdnB1eEF0ajBIUkFn?oc=5",
-      "published_at": "2026-12-24T16:05:30+00:00",
-      "publisher": "Benzinga",
+      "title": "Elevra Lithium Limited ADR Stock Price Today | ELVR Live Chart & News - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sLW5NT3hKMXdvMzYycVZ1M0hzcHJRaExGMFFiQWtmQ3Q4aE4tbm1ONk1ybHNQbUxBN2MxbzZ1VEFNdllUNV9WSU0wMmN3TGQzRU93MnRDQmFLNzBVTDkyZA?oc=5",
+      "published_at": "2026-12-25T01:24:26+00:00",
+      "publisher": "Traders Union",
       "category": "中概",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
     },
     {
-      "title": "U.S. Treasury yields hold above 5% as firm inflation data erodes haven demand - PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDBJX3NpMkc2Z0Z4RWNkXzE4dEVjWXA4M1JMNG00TFlpcURObGxOLUpaM0ZyU3NuZjRkTG9sMEVMaDlxNWM5SS1EQ28xM0djTXlmbEs4b05JLV9vVm9MYkdtMXhqeWdxUl9LUjFtQUNtSngzQ1Y5R09WNU9FTmkxbUh2djlaZDNyOXV6TnlSZUNIVE9sTFJRd0dud0FDd0dRUFp2Vw?oc=5",
-      "published_at": "2026-12-24T14:02:19+00:00",
-      "publisher": "PrimeXBT",
+      "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+      "published_at": "2026-12-24T21:58:46+00:00",
+      "publisher": "WSJ",
       "category": "宏观",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Tencent Music Entertainment Group (1698.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRzZqWTlZbjhZZmZMRHhZUnVRWW5famM5VnN0S0JMSXRPa2Vmd2FpSjNaQU5WbUtGU1FYZzJaTUQ5S0ZqaVpkZEh2RHg3b3ZQSWVtcXFB?oc=5",
-      "published_at": "2026-12-24T13:32:06+00:00",
-      "publisher": "Yahoo! Finance Canada",
-      "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "4 Media Stocks That Are Worth Buying in a Prospering Industry - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnN4ekxiSkJhSWdGSlJNaXpnWndLVUpTZ3JxZklBOXlrR1Q1bm9FaFdVNEdjZENfUG9SUHpOa19OYndsTVZ1clpSRG1udkRfQVpfVzAyUkhWV2pNdGdldG9oaUNIeHZuaHRDOG9hVVNxdC0wUllsN1dETWEyZzZDT0F1bHI3bnEwR1JvX2ljQlY1NktJTWJyQjBFSFF4QS10MzJQRGxKRDFmX2gzT0lsQkNWN3FwbHdW?oc=5",
-      "published_at": "2026-12-24T13:08:00+00:00",
-      "publisher": "TradingView",
-      "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "HKD393.8M Southbound Trading Net Inflow to TENCENT - AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVMydGVxNXZNWFVOLXBNTkk3Ykt1RlRVLVlnaHBrakF4YmNSYkRDN2pCdXRTOGFLdENudUpyT1JmbHdhRWYzTFZrSFFtQUdScTBveWt4ekRRbUpKNXk3UGV5Z3lyNFZ5S1RLUm9sdXQ1UXFEM1BpckhZd2h5dk13WnlRNU5oR19XMmxvYjZfRlpzVy1sWWJ1MFh1OA?oc=5",
-      "published_at": "2026-12-24T10:25:00+00:00",
-      "publisher": "AASTOCKS.com",
-      "category": "中概",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "Shares advance on US-China trade truce extension and oil prices fall - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEtvT3lBS0NfLVpyUnViQUppb0lnc1hWVkE5SnNQUTN6eVdOZi1IVklrRXd2aE9BYnRtb1ZHeE51b21DckhPY3QtNVFNZGhiOEk3bXZob3ZFazd6eWJQbEhtZkdsSWRMQVRIelc3dHRMdlozUkRXQVd5cnFlLUU0aF9vSEd3ZzUzcWNvNXNmU1c3WkJ2WFo5S0pQNFFUcENDY3c?oc=5",
-      "published_at": "2026-12-24T09:28:26+00:00",
-      "publisher": "Breaking News, Latest News and Videos",
-      "category": "宏观",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "SK Hynix (NASDAQ:SKHY) Stands Out for High Growth and Improving Fundamentals - ChartMill",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2E1UnZSLWF6blgtUmM2MFc3bEVIV1NHQkpqUmd0OGcyWnQ1WlNxeXcxNWpEYlpHLXc5R3VHcnkyZlFHRDVTcEpTY1EybE9nWVZ2R3QxZFdSQnlIbGhOeC1vazBTa1FPQ1ZlV0R6dTlZOWxfV1VjMmVfelA0UmdCcG9aWHV2XzVxNE5RNFRSU1ZreEctTV96N0VqYVhFQldZaWZpb0xlWVNNRE1XLXptcVhwVGlNd09sRGFtWmpqWVNKLUE?oc=5",
-      "published_at": "2026-12-24T09:21:01+00:00",
-      "publisher": "ChartMill",
-      "category": "半导体",
-      "potentially_material": false,
-      "verified": false,
-      "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
-    },
-    {
-      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-      "published_at": "2026-12-24T08:42:10+00:00",
-      "publisher": "Reuters",
-      "category": "监管",
       "potentially_material": false,
       "verified": false,
       "note": "RSS新闻标题，事件重要性由关键词粗筛；未经独立核实"
